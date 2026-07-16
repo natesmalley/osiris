@@ -1,0 +1,19 @@
+{
+  "interval_s": 300,
+  "cost_per_hour": 0.014,
+  "host_tokens_per_hour": 1800000,
+  "request_log": "sample/requests.jsonl",
+  "ollama_url": null,
+  "ledger_path": "out/osiris.db",
+  "report_dir": "out",
+  "report_keep": 20,
+  "hash_prompts": false,
+  "_notes": {
+    "interval_s": "Scrape interval in seconds. Minimum recommended: 300 (5 min).",
+    "cost_per_hour": "Your host's hourly cost in USD. Used for dollar attribution in findings.",
+    "host_tokens_per_hour": "Sustained token throughput ceiling of your host. Used to compute $/token.",
+    "ollama_url": "Set to e.g. 'http://127.0.0.1:11434' to enable idle-capacity detection via Ollama /api/ps.",
+    "report_keep": "How many report files to keep in report_dir. Older files are deleted. 0 = unlimited.",
+    "hash_prompts": "Set to true to never store raw prompt text. Only prefix hashes and similarity sketches are kept."
+  }
+}
